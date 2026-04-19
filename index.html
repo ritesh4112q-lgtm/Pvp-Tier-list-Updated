@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> &#128293; Minecraft PvP Tier List</title>
+
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+    }
+
+    input, button {
+      padding: 10px;
+      margin: 10px;
+    }
+
+    #main {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Login</h1>
+
+  <input type="text" id="name" placeholder="Enter your name">
+  <br>
+  <button onclick="login()">Enter</button>
+
+  <div id="main">
+    <h1> &#128293; PvP Tier List</h1>
+
+    <h2>S Tier</h2>
+    <p>Ritesh
+       Shreyansh
+    </p>
+
+    <h2>A Tier</h2>
+    <p>Rupak
+      Aadinath
+      Satya
+    </p>
+  </div>
+
+  <script>
+    function login() {
+      let username = document.getElementById("name").value;
+
+      if (username === "Ritesh" || username === "Ritesh") {
+        document.getElementById("main").style.display = "block";
+      } else {
+        alert("Access Denied :x:");
+      }
+      }
+  </script>
+
+</body>
+</html>
